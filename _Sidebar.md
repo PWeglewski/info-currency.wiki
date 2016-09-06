@@ -1,0 +1,1 @@
+* [Strona startowa] (https://github.com/PWeglewski/info-currency/wiki)
