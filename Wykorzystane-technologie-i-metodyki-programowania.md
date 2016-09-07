@@ -11,7 +11,6 @@ W celu wykonania projektu korzystaliśmy z następujących technologi i metodyk 
    * Singleton
    * Inverse of control
    * Dependency Injection
-   * Chain of responsibility
 
 6. Javascript i JQuery
 7. Baza danych
