@@ -1,4 +1,5 @@
 W celu wykonania projektu korzystaliśmy z następujących technologi i metodyk programowania:
+
 1. Spring-Boot - framework, na którym oparta jest nasz aplikacja
 
 2. Aspekty (AOP) - mierzenie czasu wykonania metody
