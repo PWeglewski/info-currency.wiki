@@ -15,3 +15,6 @@ W celu wykonania projektu korzystaliśmy z następujących technologi i metodyk 
 
 6. Javascript i JQuery
 7. Baza danych
+8. Konfiguracja Travisa
+9. Parsowanie XML
+10. Zaciąganie danych z zewnętrznych serwisów internetowych
