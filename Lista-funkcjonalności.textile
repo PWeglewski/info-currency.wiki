@@ -1,4 +1,4 @@
-## Co oferuje aplikacja?
+#  Co oferuje aplikacja?
 - utworzenie konta własnego użytkownika
 - logowanie po utworzeniu konta
 - sprawdzenie aktualnego kursu wybranej waluty
